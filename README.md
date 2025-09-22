@@ -16,7 +16,11 @@ MySQL
 Endpoints
 
 GET	/api/clientes	Lista todos os clientes
+
 GET	/api/clientes/{id}	Busca um cliente por ID
+
 POST	/api/clientes	Cria um novo cliente
+
 PUT	/api/clientes/{id}	Atualiza um cliente existente
+
 DELETE	/api/clientes/{id}	Remove um cliente
