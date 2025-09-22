@@ -1,0 +1,19 @@
+﻿namespace ClienteCad
+{
+    public class _
+    {
+        # Build
+bin/
+obj/
+.vs/
+
+# Config
+appsettings.Development.json
+
+# Outros
+*.user
+*.db
+*.sqlite
+
+    }
+}
